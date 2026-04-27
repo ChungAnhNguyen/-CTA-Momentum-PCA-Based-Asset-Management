@@ -36,15 +36,15 @@ project/
 ├── sp500.csv                          # Raw S&P 500 daily prices (503 cols · 16 112 rows)
 └── NGUYEN_Chung_project_data_asset_management.ipynb
     ├── Data Process                   # Cleaning, filtering, date indexing
-    ├── Question 1 — Moving Average
-    ├── Question 2 — Buy / Sell Signals
-    ├── Question 3 — Portfolio Valuation
-    ├── Question 4 — Sensitivity Analysis (m ∈ [5, 20])
-    ├── Question 5 — PCA
-    ├── Question 6 — Eigenvector Simplification
-    ├── Question 7 — CTA on Eigenvectors
-    ├── Question 8 — Correlation Graph
-    └── Question 9 — Minimum Spanning Tree (MST)
+    ├── Part 1 — Moving Average
+    ├── Part 2 — Buy / Sell Signals
+    ├── Part 3 — Portfolio Valuation
+    ├── Part 4 — Sensitivity Analysis (m ∈ [5, 20])
+    ├── Part 5 — PCA
+    ├── Part 6 — Eigenvector Simplification
+    ├── Part 7 — CTA on Eigenvectors
+    ├── Part 8 — Correlation Graph
+    └── Part 9 — Minimum Spanning Tree (MST)
 ```
 
 ---
