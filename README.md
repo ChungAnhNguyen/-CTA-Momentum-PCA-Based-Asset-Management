@@ -14,21 +14,6 @@ This project implements a complete **quantitative asset management system** comb
 
 Applied to **10 S&P 500 equities** over **1 003 trading days** (January 2022 – December 2025).
 
----
-
-## 🏆 Key Results
-
-| Metric | Value |
-|--------|-------|
-| Universe | NVDA · AAPL · MSFT · AVGO · META · AMZN · TSLA · LLY · JPM · NFLX |
-| Trading Period | 2022-01-03 → 2025-12-31 |
-| Initial Capital | €100 (€10 per asset, equal-weight) |
-| Best CTA Return (MA window) | **+80.05%** at m = 11 days |
-| PCA Components retained (80% rule) | **6 PCs** explaining 85.49% of variance |
-| Best eigenvector strategy (PC4) | **+574.55%** (Long JPM/NFLX · Short NVDA/AVGO) |
-
----
-
 ## 🗂️ Project Structure
 
 ```
